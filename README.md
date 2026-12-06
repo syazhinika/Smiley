@@ -22,62 +22,6 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
-smiley.html
-```
-
-<html>
-    <head>
-        <title>SMILEY</title>
-        <style>
-            canvas
-            {
-                border: 5px solid black;
-                display: block;
-                margin: auto;
-            }
-            h1
-            {
-                text-align: center;
-            }
-        </style>
-    </head>
-    <body>
-        <h1>YAZHINIKA - 26004619</h1>
-
-        <canvas id="graph" width="700" height="600"></canvas>
-
-        <script>
-            var c=document.getElementById('graph');
-            var ctx=c.getContext('2d');
-
-            ctx.beginPath();
-            ctx.arc(350,350,225,0,2*Math.PI);
-            ctx.fillStyle='plum';
-            ctx.strokeStyle='purple';
-            ctx.stroke();
-            ctx.fill();
-
-            ctx.beginPath();
-            ctx.arc(250,250,25,0,2*Math.PI);
-            ctx.fillStyle='black';
-            ctx.fill();
-
-            ctx.beginPath();
-            ctx.arc(450,250,25,0,2*Math.PI);
-            ctx.fillStyle='black';
-            ctx.fill();
-
-            ctx.beginPath();
-            ctx.arc(350,365,100,0,Math.PI);
-            ctx.fillStyle='black';
-            ctx.strokeStyle='black';
-            ctx.stroke();
-            ctx.fill();
-        </script>
-    </body>
-</html>
-```
-
 
 
 ## OUTPUT
